@@ -1,5 +1,7 @@
 # Qwen3.6 Enhanced Chat Template
 
+**[中文文档](README_CN.md)** | English
+
 An enhanced and hardened [Qwen3.6](https://huggingface.co/collections/Qwen/qwen36-67e4c11b407c) Jinja2 chat template that fixes **9 bugs** from the official template and adds **dynamic thinking toggle**, **defensive type checking**, and **multi-engine compatibility**.
 
 Based on the excellent [Qwen-Fixed-Chat-Templates](https://github.com/froggeric/Qwen-Fixed-Chat-Templates) project by froggeric, with additional hardening and enhancements.

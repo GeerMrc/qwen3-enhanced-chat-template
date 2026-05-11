@@ -1,5 +1,7 @@
 # Qwen3.6 增强版 Chat Template
 
+中文 | **[English](README.md)**
+
 基于 [Qwen3.6](https://huggingface.co/collections/Qwen/qwen36-67e4c11b407c) 官方 Jinja2 Chat Template 的增强修复版本。修复了官方模板的 **9 个 Bug**，新增**动态思考模式切换**、**防御性类型检查**和**多引擎兼容**。
 
 基于 froggeric 的优秀社区项目 [Qwen-Fixed-Chat-Templates](https://github.com/froggeric/Qwen-Fixed-Chat-Templates)，并进行了额外的防御性增强和功能扩展。
